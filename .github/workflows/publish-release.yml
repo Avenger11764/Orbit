@@ -1,0 +1,32 @@
+# Publishes the GitHub release (which Orbit's "Update ready" notice reads) once the Microsoft Store
+# serves a new version. Notes wait in .github/upcoming/<version>.md. See .github/scripts/publish-release.mjs.
+name: Publish release when live in the Store
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Publish if the Store has a newer version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          node .github/scripts/publish-release.mjs
