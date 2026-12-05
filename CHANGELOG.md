@@ -3,6 +3,11 @@
 Releases are published here and in the Microsoft Store. Watch this repository (**Watch › Custom › Releases**) to be notified.
 The full changelog is also on the website: https://orbit-official-website.vercel.app/changelog
 
+## 1.1.9
+
+### Fixes
+- **Orbit Pro stays on when the Microsoft Store is slow.** Before, Pro could switch off after a restart until the Store answered.
+
 ## 1.1.8
 
 ### Fixes
