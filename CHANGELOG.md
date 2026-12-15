@@ -3,6 +3,13 @@
 Releases are published here and in the Microsoft Store. Watch this repository (**Watch › Custom › Releases**) to be notified.
 The full changelog is also on the website: https://orbit-official-website.vercel.app/changelog
 
+## 1.2.0
+
+### What's new
+- **Pin to screen (Pro).** Snip any part of the screen and it floats above your other windows. Drag to move it, scroll to zoom, Ctrl+scroll to make it see-through, and right-click to copy the picture or the text in it, or save it.
+- **Scan QR.** Point at a QR code anywhere on screen (a web page, a video call, a PDF) and Orbit copies what's in it, offline. Wi-Fi codes give you the password.
+- **Show as QR.** Select a link or some text, open the wheel, and Orbit shows it as a QR code to scan with your phone.
+
 ## 1.1.9
 
 ### Fixes
