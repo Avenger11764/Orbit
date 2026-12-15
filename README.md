@@ -44,6 +44,7 @@ Hold a key or a mouse button and a wheel opens right at your pointer, with your 
 </table>
 
 - **Gallery:** ready-made wheels for 28 popular apps and 25 ready-made rings.
+- **Screen tools:** pin a snip of the screen so it floats above your windows, pick any color on screen, scan a QR code on screen, or turn a link into a QR code for your phone.
 - **Polite with games:** stays out of fullscreen apps and the apps you choose.
 - **Private by design:** no account, no tracking; files are converted on your PC and never uploaded.
 
@@ -61,9 +62,12 @@ Hold a key or a mouse button and a wheel opens right at your pointer, with your 
 | Rings inside rings | 1 level | 3 levels |
 | App wheels | 1, plus the Files wheel | Unlimited, each with its own shortcut |
 | Apps, files, folders, websites, shortcuts, media keys, window snapping | ✓ | ✓ |
+| Window tools: see-through, focus on one window | ✓ | ✓ |
+| QR codes: scan one on screen, or show text as a QR code | ✓ | ✓ |
 | File tools: zip, copy path, terminal here | ✓ | ✓ |
 | Convert files: pictures, PDFs, video, audio, Office | | ✓ |
 | Text tools, snippets, macros, clipboard history | | ✓ |
+| Pin to screen, color picker | | ✓ |
 | Looks | One wheel; dark, light, high contrast; any accent colour | Slices, Tiles, liquid glass, every theme and animation |
 
 Orbit Pro is a one-time purchase in the Microsoft Store, and you can try it free for a day.
