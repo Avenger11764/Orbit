@@ -3,6 +3,14 @@
 Releases are published here and in the Microsoft Store. Watch this repository (**Watch › Custom › Releases**) to be notified.
 The full changelog is also on the website: https://orbit-official-website.vercel.app/changelog
 
+## 1.2.1
+
+### What's new
+- **Resize pinned pictures.** Drag any edge or corner of a pin to make it bigger or smaller. It keeps its shape.
+
+### Fixes
+- **Clearer help when a payment is refused.** If the Microsoft Store or your bank refuses the payment for Orbit Pro, Orbit now says the purchase did not complete and links to things you can try.
+
 ## 1.2.0
 
 ### What's new
